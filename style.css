@@ -1,32 +1,98 @@
-body{
-    color: #222222;
-    background-color: #F8F9FA;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    margin: 0%;
+/*reset css*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-nav a{
-    text-decoration: none;
-    color: #f4f8f8;
-}    
-nav a:hover{
-    color: #07f8f8;
+
+/*html style*/
+
+html {
+  scroll-behavior:smooth ;
 }
-ul{
-    list-style-type: none;
-    margin: 0;
-    padding:0;
-    overflow: hidden;
-    background-color: #0b0b0b;
+
+/*body style*/
+
+body {
+  background-color: #f5e6cc;
+  color: #333333;
+  font-family: "Poppins", sans-serif;
+  margin: 0%;
 }
-li{
-  float: left;
-  padding : 14px 16px;
+
+/*navigation bar style* begin*/
+
+nav {
+    background-color: #222222;
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:0 1rem;
+
+}
+
+.nav-list {
+  background-color: #222222;
+  padding: 1.3em;
+  display: flex;
+  column-gap: 1em;
+}
+.name {
+  color: #f8f9fa;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.nav-list li {
+  list-style-type: none;
+  text-transform: uppercase;
+}
+
+/*button style*/ 
+
+.nav-list li a {
+  text-decoration: none;
+  padding: 1rem;
+}
+
+.nav-list li a:visited {
+  color: #f8f9fa;
+}
+
+.nav-list li a:hover {
+  color: rgb(240, 134, 134);
+}
+
+.nav-list li a:active {
+  color: #f8f9fa;
+}
+
+/*navigation bar style* end*/
+
+.welcome {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  text-transform: uppercase;
   text-align: center;
+  font-size: 5rem;
+  background-image: url("/images/i.webp");
+  background-size: 100% 100%;
+  color: #f08080;
 }
-h1{ 
-    padding-top: 1rem;
-    padding-bottom:1rem;
+.footer{
+    display: flex;
+    justify-content: center;
+    background-color: #222222;
+    padding: 1rem;
+    position: sticky;
+    bottom: 0;
+}
+.top-link {
+    text-decoration: none;
+    color: #f8f9fa;
     text-transform: capitalize;
-    text-align: center;
-    font-weight: 1000;
+    
 }
