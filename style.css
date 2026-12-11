@@ -12,11 +12,17 @@ html {
   scroll-behavior:smooth ;
 }
 
+/*variable declaration*/
+:root{
+    --BG-COLOR:#f5e6cc;
+    --COLOR:#333333;
+}
+
 /*body style*/
 
 body {
-  background-color: #f5e6cc;
-  color: #333333;
+  background-color: var(--BG-COLOR);
+  color: var(--COLOR);
   font-family: "Poppins", sans-serif;
   margin: 0%;
 }
@@ -28,16 +34,15 @@ nav {
     position: sticky;
     top: 0;
     display: flex;
-    align-items: center;
-    justify-content: space-between;
     padding:0 1rem;
-
+    align-items: center;
 }
 
 .nav-list {
   background-color: #222222;
-  padding: 1.3em;
+  padding: 1.9em;
   display: flex;
+  justify-content: flex-start;
   column-gap: 1em;
 }
 .name {
@@ -45,21 +50,23 @@ nav {
   font-size: 1.5rem;
   font-weight: bold;
   text-transform: uppercase;
+  display: flex;
+  justify-content: flex-start;
+  letter-spacing: 0.4rem;
 }
 .nav-list li {
   list-style-type: none;
   text-transform: uppercase;
+  font-size: 1.3rem;
 }
 
 /*button style*/ 
 
-.nav-list li a {
+
+:is(a:visited,a:link) {
+  color: white;
   text-decoration: none;
   padding: 1rem;
-}
-
-.nav-list li a:visited {
-  color: #f8f9fa;
 }
 
 .nav-list li a:hover {
@@ -72,21 +79,28 @@ nav {
 
 /*navigation bar style* end*/
 
+/*welcome text*/
+
 .welcome {
   padding-top: 100px;
   padding-bottom: 100px;
   text-transform: uppercase;
   text-align: center;
   font-size: 5rem;
-  background-image: url("/images/i.webp");
-  background-size: 100% 100%;
-  color: #f08080;
+  -webkit-background-clip: text;
+  background-image: url("images/bg.jpeg");
+  background-position: center;
+  color: transparent;
 }
+.txt-bg{
+    background-image: url("images/BG-TXT.jpeg");
+}
+ 
 .footer{
     display: flex;
     justify-content: center;
     background-color: #222222;
-    padding: 1rem;
+    padding: 0.6rem;
     position: sticky;
     bottom: 0;
 }
